@@ -47,17 +47,6 @@ Platform focused on **performance tracking and growth systems**.
 
 AI powered platform designed to improve **mineral exploration intelligence** through geospatial insights and analytics.
 
----
-
-## 📊 GitHub Stats
-
-![Sharad's GitHub stats](https://github-readme-stats.vercel.app/api?username=sharad619619&show_icons=true&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sharad619619&theme=tokyonight)
 
 ---
 
